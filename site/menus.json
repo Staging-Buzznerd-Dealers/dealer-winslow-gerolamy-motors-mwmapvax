@@ -364,6 +364,102 @@
           "ref": "contact"
         }
       ]
+    },
+    {
+      "id": "hv-main",
+      "name": "Main navigation (homepage)",
+      "items": [
+        {
+          "id": "hv-inventory",
+          "label": "Inventory",
+          "type": "inventory",
+          "ref": "inventory"
+        },
+        {
+          "id": "hv-service",
+          "label": "Service",
+          "type": "page",
+          "ref": "service"
+        },
+        {
+          "id": "hv-parts",
+          "label": "Parts",
+          "type": "inventory",
+          "ref": "parts"
+        },
+        {
+          "id": "hv-rental",
+          "label": "Rental & Leasing",
+          "type": "page",
+          "ref": "rental"
+        },
+        {
+          "id": "hv-brochures",
+          "label": "Brochures & Spec Sheets",
+          "type": "url",
+          "url": "/#contact"
+        }
+      ]
+    },
+    {
+      "id": "hv-utility",
+      "name": "Utility bar links (homepage)",
+      "items": [
+        {
+          "id": "hu-careers",
+          "label": "Careers",
+          "type": "url",
+          "url": "/#contact"
+        },
+        {
+          "id": "hu-about",
+          "label": "About Us",
+          "type": "page",
+          "ref": "about"
+        },
+        {
+          "id": "hu-loc",
+          "label": "Peterborough",
+          "type": "page",
+          "ref": "service-parts-locations"
+        }
+      ]
+    },
+    {
+      "id": "hv-footer-company",
+      "name": "Footer — Company (homepage)",
+      "items": [
+        {
+          "id": "hf-inventory",
+          "label": "Inventory",
+          "type": "inventory",
+          "ref": "inventory"
+        },
+        {
+          "id": "hf-parts",
+          "label": "Parts",
+          "type": "inventory",
+          "ref": "parts"
+        },
+        {
+          "id": "hf-about",
+          "label": "About Us",
+          "type": "page",
+          "ref": "about"
+        },
+        {
+          "id": "hf-careers",
+          "label": "Careers",
+          "type": "url",
+          "url": "/#contact"
+        },
+        {
+          "id": "hf-rental",
+          "label": "Rental & Leasing",
+          "type": "page",
+          "ref": "rental"
+        }
+      ]
     }
   ]
 }
