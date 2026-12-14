@@ -181,7 +181,7 @@
             {
               "icon": {
                 "src": "/icons/calendar.svg",
-                "alt": "Calendar",
+                "alt": "",
                 "width": 24,
                 "height": 24
               },
@@ -191,7 +191,7 @@
             {
               "icon": {
                 "src": "/icons/package.svg",
-                "alt": "Parts",
+                "alt": "",
                 "width": 24,
                 "height": 24
               },
@@ -201,7 +201,7 @@
             {
               "icon": {
                 "src": "/icons/truck.svg",
-                "alt": "Delivery truck",
+                "alt": "",
                 "width": 24,
                 "height": 24
               },
@@ -211,7 +211,7 @@
             {
               "icon": {
                 "src": "/icons/users.svg",
-                "alt": "Family",
+                "alt": "",
                 "width": 24,
                 "height": 24
               },
@@ -221,7 +221,7 @@
             {
               "icon": {
                 "src": "/icons/star.svg",
-                "alt": "Star",
+                "alt": "",
                 "width": 24,
                 "height": 24
               },
@@ -550,7 +550,7 @@
               "title": "International Truck Preventive Maintenance Schedules for Ontario Fleets",
               "excerpt": "Service intervals, seasonal planning, and uptime strategies. We help fleets across Ontario build preventive maintenance schedules that reduce downtime and control operating costs.",
               "ctaLabel": "Read more",
-              "url": "/blog"
+              "url": "/blog/international-truck-preventive-maintenance-schedules-for-ontario-fleets"
             },
             {
               "image": {
