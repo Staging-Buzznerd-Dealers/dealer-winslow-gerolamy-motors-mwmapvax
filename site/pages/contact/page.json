@@ -323,6 +323,62 @@
               "text": "Fax: (705) 742-2551"
             }
           ]
+        },
+        "snapshots": {
+          "mc-widget": {
+            "locations": [
+              {
+                "id": "30",
+                "name": "Peterborough",
+                "subtitle": "",
+                "slug": "main",
+                "num": "01",
+                "href": null,
+                "streetAddress": "1018 Lansdowne St. West, P.O. Box 6 Peterborough, Ontario K9J 6Y5 Canada",
+                "city": "P.O. Box 6 Peterborough",
+                "region": null,
+                "postalCode": null,
+                "country": null,
+                "latitude": null,
+                "longitude": null,
+                "phone": null,
+                "phoneUrl": null,
+                "mapUrl": "https://www.google.com/maps/search/?api=1&query=1018%20Lansdowne%20St.%20West%2C%20P.O.%20Box%206%20Peterborough%2C%20Ontario%20K9J%206Y5%20Canada%2C%20P.O.%20Box%206%20Peterborough",
+                "email": null,
+                "brands": "",
+                "services": "",
+                "perks": "",
+                "brandKeys": "",
+                "perkKeys": "",
+                "perk1": null,
+                "perk2": null,
+                "perk3": null,
+                "departments": "",
+                "hours": "",
+                "phone2": null,
+                "phone2Url": null,
+                "phone3": null,
+                "phone3Url": null,
+                "group": null,
+                "groupKey": null,
+                "photo": {
+                  "src": "",
+                  "alt": ""
+                },
+                "banner": {
+                  "src": "",
+                  "alt": ""
+                },
+                "brandRows": [],
+                "serviceRows": [],
+                "perkRows": [],
+                "departmentRows": [],
+                "hoursRows": []
+              }
+            ],
+            "brandFacets": [],
+            "perkFacets": []
+          }
         }
       }
     },
@@ -458,6 +514,9 @@
                   "a": ""
                 }
               ]
+            },
+            "snapshot": {
+              "items": []
             }
           }
         }
