@@ -233,7 +233,9 @@
       },
       "styles": {
         "base": {
-          "background": "#f2f2f2"
+          "background": "#f2f2f2",
+          "paddingBottom": 50,
+          "paddingTop": 50
         }
       },
       "children": []
