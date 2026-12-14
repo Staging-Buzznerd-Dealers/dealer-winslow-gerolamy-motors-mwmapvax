@@ -2,9 +2,69 @@
   "slug": "fleet-maintenance-planning-for-central-ontario-trucking-companies",
   "title": "Fleet Maintenance Planning For Central Ontario Trucking Companies",
   "date": "2026-05-15",
-  "description": "Preventative maintenance, downtime reduction, and efficient repair scheduling. We help trucking companies across Central Ontario develop structured fleet maintenance plans that reduce downtime.",
+  "description": "Preventative maintenance, downtime reduction and efficient repair scheduling: structured fleet maintenance plans for Central Ontario trucking companies.",
   "coverImage": "/images/service-center.jpg",
   "category": "News",
   "status": "published",
-  "body": "<p>Preventative maintenance, downtime reduction, and efficient repair scheduling. We help trucking companies across Central Ontario develop structured fleet maintenance plans that reduce downtime.</p>"
+  "version": 2,
+  "nodes": [
+    {
+      "id": "pbn-placed",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "post-banner",
+        "values": {
+          "title": "Fleet Maintenance Planning For Central Ontario Trucking Companies",
+          "category": "News",
+          "meta": "MAY 15, 2026",
+          "image": {
+            "src": "/images/service-center.jpg",
+            "alt": "Two Winslow-Gerolamy technicians inspecting a truck engine in the service bay",
+            "width": 1200,
+            "height": 630
+          }
+        }
+      }
+    },
+    {
+      "id": "pst",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "card",
+        "anchor": "article"
+      },
+      "children": [
+        {
+          "id": "pst-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "align": "start",
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "pst-body",
+              "type": "column",
+              "props": {
+                "span": 9
+              },
+              "children": [
+                {
+                  "id": "a01",
+                  "type": "text",
+                  "props": {
+                    "text": "Preventative maintenance, downtime reduction, and efficient repair scheduling. We help trucking companies across Central Ontario develop structured fleet maintenance plans that reduce downtime.",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

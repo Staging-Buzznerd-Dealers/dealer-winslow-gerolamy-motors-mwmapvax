@@ -2,7 +2,7 @@
   "slug": "international-truck-preventive-maintenance-schedules-for-ontario-fleets",
   "title": "International Truck Preventive Maintenance Schedules For Ontario Fleets",
   "date": "2026-05-15",
-  "description": "Service intervals, seasonal planning, and uptime strategies. Winslow-Gerolamy Motors helps fleets across Ontario develop preventive maintenance schedules that reduce downtime, control operating costs, and extend truck life.",
+  "description": "Service intervals, seasonal planning and uptime strategies: how Ontario fleets can build International truck preventive maintenance schedules that cut downtime.",
   "coverImage": "/images/dpf-shop-lift.jpg",
   "category": "News",
   "status": "published",
@@ -153,7 +153,7 @@
                           "type": "heading",
                           "props": {
                             "text": "Need Help Building A Preventive Maintenance Plan?",
-                            "headingLevel": 3
+                            "headingLevel": 2
                           }
                         },
                         {
