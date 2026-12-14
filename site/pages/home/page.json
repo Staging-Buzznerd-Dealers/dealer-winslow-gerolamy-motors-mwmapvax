@@ -234,8 +234,8 @@
       "styles": {
         "base": {
           "background": "#f2f2f2",
-          "paddingBottom": 50,
-          "paddingTop": 50
+          "paddingTop": 50,
+          "paddingBottom": 30
         }
       },
       "children": []
