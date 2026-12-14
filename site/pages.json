@@ -22,7 +22,7 @@
   },
   {
     "slug": "service",
-    "title": "Heavy-Duty Truck Service & Repair in Central Ontario",
+    "title": "Heavy-Duty Truck Service & Repair",
     "description": "Full-service maintenance and repair for heavy-duty trucks across Central Ontario, supporting both owner-operators and commercial fleets.",
     "path": "/service",
     "out": "service/index.html",
@@ -58,7 +58,7 @@
   },
   {
     "slug": "parts",
-    "title": "Heavy-Duty Truck Parts in Central Ontario",
+    "title": "Heavy-Duty Truck Parts",
     "description": "One of the largest inventories of heavy-duty truck parts in Central Ontario: OEM and aftermarket parts, daily delivery and a knowledgeable parts team.",
     "path": "/parts",
     "out": "parts/index.html",
@@ -94,8 +94,8 @@
   },
   {
     "slug": "eld",
-    "title": "ELD – Geotab Electronic Logging Devices",
-    "description": "Winslow-Gerolamy Motors is an authorized Geotab reseller and installer: a simple ELD solution for log management, hours-of-service alerts, DVIRs and compliance.",
+    "title": "ELD – Geotab Logging Devices",
+    "description": "Authorized Geotab reseller and installer in Peterborough: a simple ELD solution for log management, hours-of-service alerts, DVIRs and compliance.",
     "path": "/eld",
     "out": "eld/index.html",
     "dir": "eld",
@@ -113,7 +113,7 @@
   {
     "slug": "fleet-maintenance",
     "title": "Fleet Maintenance",
-    "description": "Data-driven fleet maintenance for trucking companies across Central Ontario: connected vehicle technology, VIN-level preventative maintenance, remote diagnostics and tire pressure monitoring.",
+    "description": "Data-driven fleet maintenance for Central Ontario carriers: connected vehicle tech, VIN-level preventative maintenance, remote diagnostics and tire monitoring.",
     "path": "/fleet-maintenance",
     "out": "fleet-maintenance/index.html",
     "dir": "fleet-maintenance",
@@ -130,7 +130,7 @@
   },
   {
     "slug": "dpf-emissions",
-    "title": "DPF & Emissions System Service in Central Ontario",
+    "title": "DPF & Emissions System Service",
     "description": "DPF cleaning, emissions diagnostics and repair for heavy-duty trucks across Central Ontario, by 310T certified and OEM-trained technicians.",
     "path": "/dpf-emissions",
     "out": "dpf-emissions/index.html",
@@ -148,8 +148,8 @@
   },
   {
     "slug": "service-parts-locations",
-    "title": "Truck Service & Parts Locations in Central Ontario",
-    "description": "Truck sales, service and parts support for fleets and owner-operators across Central Ontario, including Peterborough, Kawartha Lakes, Durham Region, the GTA and Eastern Ontario.",
+    "title": "Service & Parts Locations",
+    "description": "Truck sales, service and parts support for fleets and owner-operators across Central Ontario, from Peterborough to the GTA and Eastern Ontario.",
     "path": "/service-parts-locations",
     "out": "service-parts-locations/index.html",
     "dir": "service-parts-locations",
@@ -166,7 +166,7 @@
   },
   {
     "slug": "international-truck-sales",
-    "title": "International Truck Sales in Central Ontario",
+    "title": "International Truck Sales",
     "description": "New and pre-owned International trucks, financing and leasing options, and fleet solutions from a family-owned dealership serving Central Ontario since 1952.",
     "path": "/international-truck-sales",
     "out": "international-truck-sales/index.html",
@@ -184,7 +184,7 @@
   },
   {
     "slug": "contact",
-    "title": "Contact Winslow-Gerolamy Motors Limited",
+    "title": "Contact Us",
     "description": "Contact Winslow-Gerolamy Motors Limited in Peterborough, Ontario for truck sales, service, parts and fleet maintenance support.",
     "path": "/contact",
     "out": "contact/index.html",

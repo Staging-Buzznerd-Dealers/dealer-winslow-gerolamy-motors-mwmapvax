@@ -2,9 +2,69 @@
   "slug": "oem-vs-aftermarket-parts-for-international-trucks",
   "title": "OEM vs. Aftermarket Parts For International Trucks",
   "date": "2026-05-15",
-  "description": "Performance, cost, and long-term reliability for fleet operations. We help fleets and owner-operators choose between OEM and aftermarket parts based on performance, cost, and reliability.",
+  "description": "Performance, cost and long-term reliability for fleet operations: how to choose between OEM and aftermarket parts for International trucks.",
   "coverImage": "/images/parts-department.jpg",
   "category": "News",
   "status": "published",
-  "body": "<p>Performance, cost, and long-term reliability for fleet operations. We help fleets and owner-operators choose between OEM and aftermarket parts based on performance, cost, and reliability.</p>"
+  "version": 2,
+  "nodes": [
+    {
+      "id": "pbn-placed",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "post-banner",
+        "values": {
+          "title": "OEM vs. Aftermarket Parts For International Trucks",
+          "category": "News",
+          "meta": "MAY 15, 2026",
+          "image": {
+            "src": "/images/parts-department.jpg",
+            "alt": "Parts counter shelves stocked with oils, fluids and truck parts",
+            "width": 1200,
+            "height": 630
+          }
+        }
+      }
+    },
+    {
+      "id": "pst",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "card",
+        "anchor": "article"
+      },
+      "children": [
+        {
+          "id": "pst-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "align": "start",
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "pst-body",
+              "type": "column",
+              "props": {
+                "span": 9
+              },
+              "children": [
+                {
+                  "id": "a01",
+                  "type": "text",
+                  "props": {
+                    "text": "Performance, cost, and long-term reliability for fleet operations. We help fleets and owner-operators choose between OEM and aftermarket parts based on performance, cost, and reliability.",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,194 @@
+{
+  "version": 2,
+  "id": "site-header",
+  "name": "Header (utility bar + main nav)",
+  "props": [],
+  "nodes": [
+    {
+      "id": "hv-util",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "hv-util-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "align": "center",
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "hv-util-left",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "children": [
+                {
+                  "id": "hv-util-phone",
+                  "type": "text",
+                  "props": {
+                    "text": "<a href=\"tel:+17057423411\"><strong>(705) 742-3411</strong></a>",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "hv-util-addr",
+                  "type": "text",
+                  "props": {
+                    "text": "<a href=\"https://www.google.com/maps/search/?api=1&query=1018+Lansdowne+St.+West,+Peterborough,+ON+K9J+6Y5\">1018 Lansdowne St. West, Peterborough, ON K9J 6Y5</a>",
+                    "width": "full"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "hv-util-right",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "hv-util-menu",
+                  "type": "menu",
+                  "props": {
+                    "menuId": "hv-utility",
+                    "layout": "horizontal",
+                    "align": "end"
+                  }
+                },
+                {
+                  "id": "hv-soc-fb",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/icons/facebook-outline.svg",
+                      "alt": "Facebook",
+                      "width": 24,
+                      "height": 24
+                    },
+                    "width": "full",
+                    "url": "https://www.facebook.com/"
+                  }
+                },
+                {
+                  "id": "hv-soc-ig",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/icons/instagram-outline.svg",
+                      "alt": "Instagram",
+                      "width": 24,
+                      "height": 24
+                    },
+                    "width": "full",
+                    "url": "https://www.instagram.com/"
+                  }
+                },
+                {
+                  "id": "hv-soc-x",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/icons/x-outline.svg",
+                      "alt": "X",
+                      "width": 24,
+                      "height": 24
+                    },
+                    "width": "full",
+                    "url": "https://x.com/"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hv-hdr",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "none"
+      },
+      "children": [
+        {
+          "id": "hv-hdr-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "align": "center",
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "hv-brand",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "hv-logo",
+                  "type": "logo",
+                  "props": {
+                    "image": {
+                      "src": "/images/logo-international-wg-dark.png",
+                      "alt": "International | Winslow-Gerolamy Motors",
+                      "width": 1400,
+                      "height": 191
+                    },
+                    "url": "/",
+                    "height": 38
+                  }
+                }
+              ]
+            },
+            {
+              "id": "hv-nav",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "children": [
+                {
+                  "id": "hv-menu",
+                  "type": "menu",
+                  "props": {
+                    "menuId": "hv-main",
+                    "layout": "horizontal",
+                    "collapseOnMobile": true,
+                    "align": "end"
+                  }
+                },
+                {
+                  "id": "hv-search",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/icons/search-white.svg",
+                      "alt": "Search inventory",
+                      "width": 24,
+                      "height": 24
+                    },
+                    "width": "full",
+                    "url": "/store/search"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "css": ""
+}
