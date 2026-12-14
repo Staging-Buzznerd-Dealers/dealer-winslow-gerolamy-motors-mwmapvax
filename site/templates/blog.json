@@ -12,93 +12,11 @@
   "nodes": [
     {
       "id": "hdr",
-      "type": "section",
+      "type": "sharedSection",
       "props": {
-        "width": "full",
-        "paddingY": 0,
-        "background": "none"
-      },
-      "children": [
-        {
-          "id": "hdr-row",
-          "type": "row",
-          "props": {
-            "gap": 0,
-            "align": "start",
-            "stackOn": "never"
-          },
-          "children": [
-            {
-              "id": "hdr-brand",
-              "type": "column",
-              "props": {
-                "span": 4
-              },
-              "children": [
-                {
-                  "id": "hdr-logo",
-                  "type": "logo",
-                  "props": {
-                    "image": {
-                      "src": "/images/logo-international-wg.png",
-                      "alt": "International | Winslow-Gerolamy Motors",
-                      "width": 4124,
-                      "height": 564
-                    },
-                    "url": "/",
-                    "height": 34
-                  }
-                }
-              ]
-            },
-            {
-              "id": "hdr-right",
-              "type": "column",
-              "props": {
-                "span": 8
-              },
-              "children": [
-                {
-                  "id": "hdr-menu",
-                  "type": "menu",
-                  "props": {
-                    "menuId": "home-main",
-                    "layout": "horizontal",
-                    "collapseOnMobile": true,
-                    "align": "end"
-                  }
-                },
-                {
-                  "id": "hdr-search",
-                  "type": "image",
-                  "props": {
-                    "image": {
-                      "src": "/icons/search-white.svg",
-                      "alt": "Search inventory",
-                      "width": 24,
-                      "height": 24
-                    },
-                    "width": "full",
-                    "url": "/store/search"
-                  }
-                },
-                {
-                  "id": "hdr-cta",
-                  "type": "buttons",
-                  "props": {
-                    "items": [
-                      {
-                        "ctaId": "header-phone"
-                      }
-                    ],
-                    "align": "left"
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "sectionId": "site-header",
+        "values": {}
+      }
     },
     {
       "id": "pb-placed",
@@ -251,12 +169,12 @@
       "id": "footer",
       "type": "sharedSection",
       "props": {
-        "sectionId": "site-footer",
+        "sectionId": "home-footer",
         "values": {
           "linkColumns": [
             {
               "heading": "Company",
-              "menuId": "footer-company"
+              "menuId": "hv-footer-company"
             },
             {
               "heading": "Legal",
