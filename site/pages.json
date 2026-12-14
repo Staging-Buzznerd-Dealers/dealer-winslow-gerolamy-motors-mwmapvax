@@ -9,7 +9,9 @@
     "status": "published",
     "seo": {
       "ogImage": null,
-      "noindex": false
+      "noindex": false,
+      "title": "Home",
+      "keywords": []
     },
     "templates": {
       "header": null,
