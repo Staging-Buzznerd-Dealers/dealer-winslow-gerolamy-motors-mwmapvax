@@ -18,21 +18,21 @@
       "id": "ct-name",
       "type": "full_name",
       "label": "Full name",
-      "placeholder": "Full name",
+      "placeholder": "Your name",
       "required": true
     },
     {
       "id": "ct-email",
       "type": "email",
       "label": "Email address",
-      "placeholder": "Email address",
+      "placeholder": "you@company.com",
       "required": true
     },
     {
       "id": "ct-message",
       "type": "paragraph",
       "label": "How can we help?",
-      "placeholder": "How can we help?",
+      "placeholder": "Tell us about your truck, part, or service need",
       "required": true
     }
   ],

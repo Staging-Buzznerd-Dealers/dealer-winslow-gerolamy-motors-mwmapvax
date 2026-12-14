@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "id": "service-list",
+  "name": "Numbered service list",
+  "props": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading"
+    },
+    {
+      "key": "intro",
+      "type": "textarea",
+      "label": "Intro"
+    },
+    {
+      "key": "items",
+      "type": "list",
+      "label": "Rows",
+      "fields": [
+        {
+          "key": "num",
+          "type": "text",
+          "label": "Number"
+        },
+        {
+          "key": "title",
+          "type": "text",
+          "label": "Title"
+        },
+        {
+          "key": "text",
+          "type": "textarea",
+          "label": "Copy"
+        },
+        {
+          "key": "ctaLabel",
+          "type": "text",
+          "label": "Link label"
+        },
+        {
+          "key": "ctaUrl",
+          "type": "url",
+          "label": "Link to"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "sl",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "none",
+        "anchor": "everything"
+      },
+      "children": [
+        {
+          "id": "sl-head-row",
+          "type": "row",
+          "props": {
+            "gap": 0
+          },
+          "children": [
+            {
+              "id": "sl-head-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "sl-head",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{heading}}",
+                    "headingLevel": 2,
+                    "eyebrow": "{{eyebrow}}",
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "sl-intro",
+                  "type": "text",
+                  "props": {
+                    "text": "{{intro}}",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sl-list",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "align": "center",
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "sl-row",
+              "type": "column",
+              "props": {
+                "span": 12,
+                "repeat": "items"
+              },
+              "children": [
+                {
+                  "id": "sl-num",
+                  "type": "text",
+                  "props": {
+                    "text": "{{num}}",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "sl-body",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "sl-body-col",
+                      "type": "column",
+                      "props": {
+                        "span": 12
+                      },
+                      "children": [
+                        {
+                          "id": "sl-title",
+                          "type": "heading",
+                          "props": {
+                            "text": "{{title}}",
+                            "headingLevel": 3
+                          }
+                        },
+                        {
+                          "id": "sl-text",
+                          "type": "text",
+                          "props": {
+                            "text": "{{text}}",
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sl-more",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "label": "{{ctaLabel}}",
+                        "url": "{{ctaUrl}}",
+                        "style": "link"
+                      }
+                    ],
+                    "align": "left"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "css": "body [data-bz-node=\"sl\"]{font-family:Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#161616;}\nbody [data-bz-node=\"sl\"]>.bz-container{width:calc(100% - 48px);max-width:1176px;margin-inline:auto;padding:0;box-sizing:border-box}\nbody :where([data-bz-node=\"sl\"]) .bz-block{padding:0;margin:0}\nbody :where([data-bz-node=\"sl\"]) .bz-block>.bz-container{padding:0;max-width:none;width:auto}\nbody [data-bz-node=\"sl-head\"] .bz-eyebrow{font:700 10px/1.2 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6b6b6a;margin:0 0 16px}\nbody [data-bz-node=\"sl-head\"] h2{font:800 30px/1.05 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:#161616;margin:0}\nbody [data-bz-node=\"sl-intro\"] .bz-text{max-width:none}\nbody [data-bz-node=\"sl-intro\"] p{font:400 15px/1.5 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#444;margin:17px 0 0;max-width:640px}\nbody [data-bz-node=\"sl-list\"]{display:block;margin-top:34px;border-top:1px solid #d9d9d9}\nbody [data-bz-node^=\"sl-row-\"]{display:grid;grid-template-columns:67px minmax(0,1fr) auto;align-items:center;column-gap:0;padding:24px 0;border-bottom:1px solid #d9d9d9}\nbody [data-bz-node^=\"sl-row-\"]{grid-column:auto}\nbody [data-bz-node^=\"sl-body-\"]{display:block}\nbody [data-bz-node^=\"sl-body-\"]>.bz-col{grid-column:auto}\nbody [data-bz-node^=\"sl-num-\"] p{font:700 12px/1 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.06em;color:#6b6b6a;margin:0}\nbody [data-bz-node^=\"sl-title-\"] h3{font:800 18px/1.2 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:0;text-transform:uppercase;color:#161616;margin:0}\nbody [data-bz-node^=\"sl-text-\"] .bz-text{max-width:none}\nbody [data-bz-node^=\"sl-text-\"] p{font:400 14px/1.5 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#444;margin:6px 0 0;max-width:915px}\nbody [data-bz-node^=\"sl-more-\"]{padding-left:40px;white-space:nowrap}\nbody [data-bz-node^=\"sl-more-\"] .bz-btns{margin:0}\nbody [data-bz-node^=\"sl-more-\"] .bz-btn{display:inline-flex;align-items:center;gap:10px;padding:0;border:0;border-radius:0;background:none;color:#161616;font:700 11.5px/1 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;height:auto;min-height:0}\nbody [data-bz-node^=\"sl-more-\"] .bz-btn::after{content:\"\";width:14px;height:14px;background:currentColor;-webkit-mask:url(/icons/arrow-right.svg) center/14px no-repeat;mask:url(/icons/arrow-right.svg) center/14px no-repeat}\nbody [data-bz-node^=\"sl-more-\"] .bz-btn:hover{color:var(--accent)}\n@media (max-width:760px){body [data-bz-node^=\"sl-row-\"]{grid-template-columns:40px minmax(0,1fr);row-gap:14px}body [data-bz-node^=\"sl-more-\"]{grid-column:2;padding-left:0}}\n"
+}

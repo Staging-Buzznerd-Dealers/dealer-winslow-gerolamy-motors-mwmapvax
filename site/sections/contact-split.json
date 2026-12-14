@@ -4,11 +4,6 @@
   "name": "Contact: photo + form",
   "props": [
     {
-      "key": "photo",
-      "type": "image",
-      "label": "Photo"
-    },
-    {
       "key": "eyebrow",
       "type": "text",
       "label": "Eyebrow"
@@ -22,6 +17,36 @@
       "key": "intro",
       "type": "textarea",
       "label": "Intro"
+    },
+    {
+      "key": "signupHeading",
+      "type": "text",
+      "label": "Sign-up heading"
+    },
+    {
+      "key": "signupText",
+      "type": "textarea",
+      "label": "Sign-up copy"
+    },
+    {
+      "key": "phone",
+      "type": "text",
+      "label": "Phone"
+    },
+    {
+      "key": "phoneUrl",
+      "type": "url",
+      "label": "Phone link"
+    },
+    {
+      "key": "email",
+      "type": "text",
+      "label": "Email"
+    },
+    {
+      "key": "address",
+      "type": "text",
+      "label": "Address"
     }
   ],
   "nodes": [
@@ -31,7 +56,7 @@
       "props": {
         "width": "boxed",
         "paddingY": 0,
-        "background": "card",
+        "background": "none",
         "anchor": "contact"
       },
       "children": [
@@ -40,32 +65,15 @@
           "type": "row",
           "props": {
             "gap": 0,
-            "align": "stretch",
+            "align": "start",
             "stackOn": "tablet"
           },
           "children": [
             {
-              "id": "ct-media",
-              "type": "column",
-              "props": {
-                "span": 6
-              },
-              "children": [
-                {
-                  "id": "ct-img",
-                  "type": "image",
-                  "props": {
-                    "image": "{{photo}}",
-                    "width": "full"
-                  }
-                }
-              ]
-            },
-            {
               "id": "ct-copy",
               "type": "column",
               "props": {
-                "span": 6
+                "span": 7
               },
               "children": [
                 {
@@ -93,11 +101,105 @@
                   }
                 }
               ]
+            },
+            {
+              "id": "ct-side",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "ct-news",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "ct-news-col",
+                      "type": "column",
+                      "props": {
+                        "span": 12
+                      },
+                      "children": [
+                        {
+                          "id": "ct-news-h",
+                          "type": "heading",
+                          "props": {
+                            "text": "{{signupHeading}}",
+                            "headingLevel": 3
+                          }
+                        },
+                        {
+                          "id": "ct-news-t",
+                          "type": "text",
+                          "props": {
+                            "text": "{{signupText}}",
+                            "width": "full"
+                          }
+                        },
+                        {
+                          "id": "ct-news-form",
+                          "type": "form",
+                          "props": {
+                            "formId": "fleet-updates"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "ct-info",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "ct-info-col",
+                      "type": "column",
+                      "props": {
+                        "span": 12
+                      },
+                      "children": [
+                        {
+                          "id": "ct-phone",
+                          "type": "text",
+                          "props": {
+                            "text": "<a href=\"{{phoneUrl}}\"><strong>{{phone}}</strong></a>",
+                            "width": "full"
+                          }
+                        },
+                        {
+                          "id": "ct-mail",
+                          "type": "text",
+                          "props": {
+                            "text": "<a href=\"mailto:{{email}}\"><strong>{{email}}</strong></a>",
+                            "width": "full"
+                          }
+                        },
+                        {
+                          "id": "ct-addr",
+                          "type": "text",
+                          "props": {
+                            "text": "{{address}}",
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
       ]
     }
   ],
-  "css": "body :where([data-bz-node=\"ct\"]) .bz-block{padding:0}\nbody :where([data-bz-node=\"ct\"]) .bz-container{padding:0;max-width:none}\nbody [data-bz-node=\"ct\"]>.bz-container{padding-inline:0}\n\nbody [data-bz-node=\"ct\"]{background:#fff;padding:100px 0 97px}\nbody [data-bz-node=\"ct\"]>.bz-container{max-width:var(--container)}\nbody [data-bz-node=\"ct-card\"]{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #d4d4d2;min-height:519px;box-sizing:border-box;margin:0 1px}\nbody [data-bz-node=\"ct-media\"],body [data-bz-node=\"ct-copy\"]{grid-column:auto}\nbody [data-bz-node=\"ct-media\"]{position:relative;min-height:517px}\nbody [data-bz-node=\"ct-media\"] .bz-block,body [data-bz-node=\"ct-media\"] .bz-container,body [data-bz-node=\"ct-media\"] figure{height:100%;margin:0}\nbody [data-bz-node=\"ct-media\"] img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 77%;border-radius:0}\nbody [data-bz-node=\"ct-copy\"]{padding:44px 33px 33px;box-sizing:border-box}\nbody [data-bz-node=\"ct-head\"] .bz-eyebrow{font:700 11px/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase;color:#6b6b6a;margin:0 0 6px;margin-bottom:8px}\nbody [data-bz-node=\"ct-head\"] h2{font:700 30.3px/1.1 var(--font-heading);letter-spacing:0;text-transform:uppercase;color:var(--ink);margin:0}\nbody [data-bz-node=\"ct-intro\"] .bz-text{max-width:520px;margin-top:18px}\nbody [data-bz-node=\"ct-intro\"] p{font:400 12.5px/23px var(--font-body);color:var(--ink);margin:0}\nbody [data-bz-node=\"ct-form\"]{margin-top:23px}\nbody [data-bz-node=\"ct-form\"] .bz-form{background:none;border:0;padding:0;max-width:440px;gap:11px}\nbody [data-bz-node=\"ct-form\"] .bz-form__t{display:none}\nbody [data-bz-node=\"ct-form\"] .bz-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}\nbody [data-bz-node=\"ct-form\"] .bz-input{height:48px;min-height:48px;padding:0 14px;border:1px solid #cfcfcd;border-radius:2px;font:400 12.5px/1 var(--font-body);color:var(--ink);background:#fff;letter-spacing:.02em}\nbody [data-bz-node=\"ct-form\"] textarea.bz-input{height:110px;padding:15px 14px;line-height:1.4;resize:vertical}\nbody [data-bz-node=\"ct-form\"] .bz-input::placeholder{color:#6b6b6a;opacity:1}\nbody [data-bz-node=\"ct-form\"] .bz-req{display:none}\nbody [data-bz-node=\"ct-form\"] .bz-btn{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 20px;border:0;border-radius:2px;background:var(--accent);color:#fff;font:700 11px/1 var(--font-body);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;width:100%;height:50px;margin-top:0}\nbody [data-bz-node=\"ct-form\"] .bz-btn:hover{background:var(--accent-dark)}\n@media (max-width:1100px){\n  body [data-bz-node=\"ct\"]{padding:72px 24px}\n  body [data-bz-node=\"ct-card\"]{grid-template-columns:1fr}\n  body [data-bz-node=\"ct-media\"]{min-height:0;aspect-ratio:16/10}\n  body [data-bz-node=\"ct-copy\"]{padding:36px 28px}\n}\n@media (max-width:640px){\n  body [data-bz-node=\"ct\"]{padding:56px 20px}\n  body [data-bz-node=\"ct-copy\"]{padding:28px 20px}\n  body [data-bz-node=\"ct-head\"] h2{font-size:26px}\n}\n"
+  "css": "body [data-bz-node=\"ct\"]{font-family:Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#161616;}\nbody [data-bz-node=\"ct\"]>.bz-container{width:calc(100% - 48px);max-width:1176px;margin-inline:auto;padding:0;box-sizing:border-box}\nbody :where([data-bz-node=\"ct\"]) .bz-block{padding:0;margin:0}\nbody :where([data-bz-node=\"ct\"]) .bz-block>.bz-container{padding:0;max-width:none;width:auto}\nbody [data-bz-node=\"ct-card\"]{display:grid;grid-template-columns:minmax(0,594px) minmax(0,534px);justify-content:space-between;gap:48px;align-items:start}\nbody [data-bz-node=\"ct-card\"]>.bz-col{grid-column:auto}\nbody [data-bz-node=\"ct-head\"] .bz-eyebrow{font:700 10px/1.2 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6b6b6a;margin:0 0 17px}\nbody [data-bz-node=\"ct-head\"] h2{font:800 30px/1.05 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:#161616;margin:0}\nbody [data-bz-node=\"ct-intro\"] .bz-text{max-width:none}\nbody [data-bz-node=\"ct-intro\"] p{font:400 14.5px/1.5 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#444;margin:17px 0 0;max-width:560px}\n/* forms */\nbody [data-bz-node=\"ct-form\"]{margin-top:24px}\nbody [data-bz-node=\"ct-form\"] .bz-form,body [data-bz-node=\"ct-news-form\"] .bz-form{background:none;border:0;padding:0;max-width:none;gap:0}\nbody [data-bz-node=\"ct-form\"] .bz-form__t,body [data-bz-node=\"ct-news-form\"] .bz-form__t{display:none}\nbody [data-bz-node=\"ct-form\"] .bz-field{gap:0;margin-bottom:14px}\nbody [data-bz-node=\"ct-form\"] .bz-label{font:700 12.5px/1 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#161616;margin:0 0 8px}\nbody [data-bz-node=\"ct-form\"] .bz-req{display:none}\nbody [data-bz-node=\"ct-form\"] .bz-input{height:46px;min-height:46px;padding:0 15px;border:1px solid #d3d3d3;border-radius:6px;font:400 15px/1 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#161616;background:#fff;box-sizing:border-box;width:100%}\nbody [data-bz-node=\"ct-form\"] textarea.bz-input{height:98px;padding:14px 15px;line-height:1.4;resize:vertical}\nbody [data-bz-node=\"ct-form\"] .bz-input::placeholder,body [data-bz-node=\"ct-news-form\"] .bz-input::placeholder{color:#7a7a7a;opacity:1}\nbody [data-bz-node=\"ct-form\"] .bz-btn{display:flex;align-items:center;justify-content:center;width:100%;height:48px;padding:0;border:0;border-radius:6px;background:#161616;color:#fff;font:700 13px/1 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-top:8px}\nbody [data-bz-node=\"ct-form\"] .bz-btn:hover,body [data-bz-node=\"ct-news-form\"] .bz-btn:hover{background:var(--accent)}\n/* sign-up card */\nbody [data-bz-node=\"ct-news-col\"]{border:1px solid #e3e3e3;border-radius:10px;padding:28px;box-sizing:border-box}\nbody [data-bz-node=\"ct-info\"]{margin-top:21px}\nbody [data-bz-node=\"ct-info-col\"]{background:#f2f2f2;border-radius:10px;padding:22px 28px;box-sizing:border-box}\nbody [data-bz-node=\"ct-news-h\"] h3{font:800 20px/1.2 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:0;text-transform:uppercase;color:#161616;margin:0}\nbody [data-bz-node=\"ct-news-t\"] .bz-text{max-width:none}\nbody [data-bz-node=\"ct-news-t\"] p{font:400 14.5px/1.45 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#444;margin:12px 0 0}\nbody [data-bz-node=\"ct-news-form\"] .bz-form{flex-wrap:nowrap;align-items:stretch;gap:12px;margin-top:20px}\nbody [data-bz-node=\"ct-news-form\"] .bz-form>*{flex:1 1 auto}\nbody [data-bz-node=\"ct-news-form\"] .bz-field{flex:1 1 0;min-width:0}\nbody [data-bz-node=\"ct-news-form\"] .bz-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}\nbody [data-bz-node=\"ct-news-form\"] .bz-req{display:none}\nbody [data-bz-node=\"ct-news-form\"] .bz-form__status:empty{display:none}\nbody [data-bz-node=\"ct-news-form\"] .bz-input{height:48px;min-height:48px;padding:0 15px;border:1px solid #d3d3d3;border-radius:6px;font:400 15px/1 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#161616;background:#fff;box-sizing:border-box;width:100%}\nbody [data-bz-node=\"ct-news-form\"] .bz-btn{flex:0 0 124px;display:flex;align-items:center;justify-content:center;height:46px;padding:0;border:0;border-radius:6px;background:#161616;color:#fff;font:700 13px/1 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}\nbody [data-bz-node=\"ct-phone\"] .bz-text,body [data-bz-node=\"ct-mail\"] .bz-text,body [data-bz-node=\"ct-addr\"] .bz-text{max-width:none}\nbody [data-bz-node=\"ct-phone\"] p,body [data-bz-node=\"ct-mail\"] p,body [data-bz-node=\"ct-addr\"] p{margin:0;font:700 15px/1.3 Montserrat,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#161616;display:flex;align-items:center;gap:13px}\nbody [data-bz-node=\"ct-mail\"] p{margin-top:12px}\nbody [data-bz-node=\"ct-addr\"] p{margin-top:12px;font-weight:400;font-size:14px;color:#444;align-items:flex-start}\nbody [data-bz-node=\"ct-phone\"] a,body [data-bz-node=\"ct-mail\"] a{color:inherit;text-decoration:none}\nbody [data-bz-node=\"ct-phone\"] p::before,body [data-bz-node=\"ct-mail\"] p::before,body [data-bz-node=\"ct-addr\"] p::before{content:\"\";flex:0 0 16px;width:16px;height:16px;background:#161616}\nbody [data-bz-node=\"ct-phone\"] p::before{-webkit-mask:url(/icons/phone.svg) center/16px no-repeat;mask:url(/icons/phone.svg) center/16px no-repeat}\nbody [data-bz-node=\"ct-mail\"] p::before{-webkit-mask:url(/icons/mail.svg) center/16px no-repeat;mask:url(/icons/mail.svg) center/16px no-repeat}\nbody [data-bz-node=\"ct-addr\"] p::before{-webkit-mask:url(/icons/map-pin.svg) center/16px no-repeat;mask:url(/icons/map-pin.svg) center/16px no-repeat}\n@media (max-width:1000px){body [data-bz-node=\"ct-card\"]{grid-template-columns:1fr;gap:40px}}\n@media (max-width:560px){body [data-bz-node=\"ct-news-form\"] .bz-form{flex-wrap:wrap}body [data-bz-node=\"ct-news-form\"] .bz-btn{flex:1 1 100%}}\n"
 }
