@@ -199,5 +199,23 @@
       "footer": null,
       "utilityNav": null
     }
+  },
+  {
+    "slug": "brochures-spec-sheets",
+    "title": "International Truck Brochures & Spec Sheets",
+    "description": "Download International MV, eMV, HV, LT, RH, HX and CV Series brochures and spec sheets, plus S13 Integrated and Cummins engine PDFs.",
+    "path": "/brochures-spec-sheets",
+    "out": "brochures-spec-sheets/index.html",
+    "dir": "brochures-spec-sheets",
+    "status": "published",
+    "seo": {
+      "ogImage": "/images/brochures/hx-series.jpg",
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    }
   }
 ]

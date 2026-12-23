@@ -1,0 +1,207 @@
+{
+  "version": 2,
+  "id": "engine-library",
+  "name": "Engine & powertrain documents (dark)",
+  "props": [
+    {
+      "key": "eyebrow",
+      "type": "text",
+      "label": "Eyebrow"
+    },
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading"
+    },
+    {
+      "key": "text",
+      "type": "textarea",
+      "label": "Copy (blank line between paragraphs)"
+    },
+    {
+      "key": "docsLabel",
+      "type": "text",
+      "label": "Label above the documents"
+    },
+    {
+      "key": "docs",
+      "type": "list",
+      "label": "Documents beside the photo",
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "label": "Document name"
+        },
+        {
+          "key": "meta",
+          "type": "text",
+          "label": "Small line under the name"
+        },
+        {
+          "key": "file",
+          "type": "url",
+          "label": "PDF file"
+        },
+        {
+          "key": "size",
+          "type": "text",
+          "label": "File size (e.g. 2.4 MB)"
+        }
+      ]
+    },
+    {
+      "key": "image",
+      "type": "image",
+      "label": "Photo"
+    },
+    {
+      "key": "moreEyebrow",
+      "type": "text",
+      "label": "Second eyebrow"
+    },
+    {
+      "key": "moreHeading",
+      "type": "text",
+      "label": "Second heading"
+    },
+    {
+      "key": "tiles",
+      "type": "list",
+      "label": "Documents shown as tiles",
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "label": "Document name"
+        },
+        {
+          "key": "meta",
+          "type": "text",
+          "label": "Small line under the name"
+        },
+        {
+          "key": "file",
+          "type": "url",
+          "label": "PDF file"
+        },
+        {
+          "key": "size",
+          "type": "text",
+          "label": "File size (e.g. 2.4 MB)"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "el",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "ink",
+        "anchor": "powertrains"
+      },
+      "children": [
+        {
+          "id": "el-h",
+          "type": "heading",
+          "props": {
+            "text": "{{heading}}",
+            "headingLevel": 2,
+            "eyebrow": "{{eyebrow}}"
+          }
+        },
+        {
+          "id": "el-text",
+          "type": "text",
+          "props": {
+            "text": "{{text}}",
+            "width": "full"
+          }
+        },
+        {
+          "id": "el-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "el-docs",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "el-label",
+                  "type": "text",
+                  "props": {
+                    "text": "{{docsLabel}}",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "el-list",
+                  "type": "pdf-list",
+                  "props": {
+                    "docs": "{{docs}}",
+                    "tone": "dark",
+                    "tiles": false
+                  }
+                }
+              ]
+            },
+            {
+              "id": "el-media",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "children": [
+                {
+                  "id": "el-img",
+                  "type": "image",
+                  "props": {
+                    "image": "{{image}}",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "el-more",
+          "type": "heading",
+          "props": {
+            "text": "{{moreHeading}}",
+            "headingLevel": 2,
+            "eyebrow": "{{moreEyebrow}}"
+          }
+        },
+        {
+          "id": "el-count",
+          "type": "text",
+          "props": {
+            "text": "{{tiles.length}} documents",
+            "width": "full"
+          }
+        },
+        {
+          "id": "el-tiles",
+          "type": "pdf-list",
+          "props": {
+            "docs": "{{tiles}}",
+            "tone": "dark",
+            "tiles": true
+          }
+        }
+      ]
+    }
+  ],
+  "css": "body :where([data-bz-node=\"el\"]) .bz-block{padding:0;margin:0}\nbody :where([data-bz-node=\"el\"]) .bz-container{padding:0;max-width:none}\nbody [data-bz-node=\"el\"]>.bz-container{padding-inline:0;max-width:1176px;margin-inline:auto}\nbody [data-bz-node=\"el\"]{background:#2a2723;padding:90px 0;scroll-margin-top:16px}\nbody [data-bz-node=\"el-h\"] .bz-eyebrow{font:700 10.5px/1.4 var(--font-body);letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.8);margin:0 0 14px}\nbody [data-bz-node=\"el-h\"] h2{font:700 36px/1.08 var(--font-heading);letter-spacing:0;text-transform:uppercase;color:#fff;margin:0}\nbody [data-bz-node=\"el-text\"] .bz-text{max-width:820px;margin-top:20px}\nbody [data-bz-node=\"el-text\"] p{font:400 13.5px/27px var(--font-body);color:rgba(255,255,255,.9);margin:0 0 14px}\nbody [data-bz-node=\"el-text\"] p:last-child{margin:0}\nbody [data-bz-node=\"el-row\"]{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:42px;align-items:center;margin-top:36px}\nbody [data-bz-node=\"el-docs\"],body [data-bz-node=\"el-media\"]{grid-column:auto;min-width:0}\nbody [data-bz-node=\"el-label\"] p{font:700 10px/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75);margin:0;padding-bottom:12px}\nbody [data-bz-node=\"el-img\"] figure{margin:0}\nbody [data-bz-node=\"el-img\"] img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.35)}\nbody [data-bz-node=\"el-more\"]{margin-top:56px}\nbody [data-bz-node=\"el-more\"] .bz-eyebrow{font:700 10.5px/1.4 var(--font-body);letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.8);margin:0 0 14px}\nbody [data-bz-node=\"el-more\"] h2{font:700 36px/1.08 var(--font-heading);letter-spacing:0;text-transform:uppercase;color:#fff;margin:0}\nbody [data-bz-node=\"el-count\"] p{font:700 10px/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75);margin:0;padding:12px 0 16px}\n@media (max-width:1100px){body [data-bz-node=\"el\"]{padding:64px 24px}body [data-bz-node=\"el\"] h2{font-size:30px}body [data-bz-node=\"el-row\"]{grid-template-columns:minmax(0,1fr);gap:28px}body [data-bz-node=\"el-media\"]{order:-1}}\n@media (max-width:640px){body [data-bz-node=\"el\"]{padding:48px 20px}body [data-bz-node=\"el\"] h2{font-size:26px}}\n"
+}
