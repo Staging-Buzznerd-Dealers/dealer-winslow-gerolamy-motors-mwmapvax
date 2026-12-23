@@ -1,0 +1,466 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "pb-placed",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "page-banner",
+        "values": {
+          "title": "Brochures & Spec Sheets",
+          "crumb": "Brochures & Spec Sheets",
+          "subtitle": "International® brochures, spec cards and spec sheets by series, plus engine and powertrain documents, all as PDF downloads.",
+          "ctaLabel": "Browse the library",
+          "ctaUrl": "#brochures",
+          "cta2Label": "Engines & powertrains",
+          "cta2Url": "#powertrains",
+          "image": {
+            "src": "/images/brochures/hero-road.jpg",
+            "alt": "Two-lane highway running through open desert country",
+            "width": 1920,
+            "height": 600
+          }
+        }
+      }
+    },
+    {
+      "id": "bi",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "bi-text",
+          "type": "text",
+          "props": {
+            "width": "full",
+            "text": "Looking for even more information about a specific International® vehicle, powertrains or additional offerings? Find all brochures, spec cards and more below.\n\nEvery document is a PDF you can view in your browser or download. To talk through a specification, call Winslow-Gerolamy Motors at (705) 742-3411."
+          }
+        }
+      ]
+    },
+    {
+      "id": "el-placed",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "engine-library",
+        "values": {
+          "eyebrow": "International® S13 Integrated Powertrain",
+          "heading": "Engines and powertrains.",
+          "text": "Brochures, spec cards and spec sheets for the International® S13 Integrated powertrain and Cummins engines.",
+          "docsLabel": "S13 Integrated",
+          "docs": [
+            {
+              "title": "S13 Integrated Brochure",
+              "meta": "International® S13 Integrated Powertrain",
+              "file": "/brochures/s13-integrated-brochure.pdf",
+              "size": ""
+            },
+            {
+              "title": "S13 Integrated LT and RH Series Spec Card",
+              "meta": "International® S13 Integrated Powertrain",
+              "file": "/brochures/s13-integrated-lt-and-rh-series-spec-card.pdf",
+              "size": ""
+            },
+            {
+              "title": "S13 Integrated HX Series Spec Card",
+              "meta": "International® S13 Integrated Powertrain",
+              "file": "/brochures/s13-integrated-hx-series-spec-card.pdf",
+              "size": ""
+            }
+          ],
+          "image": {
+            "src": "/images/brochures/engines-powertrains.jpg",
+            "alt": "Close-up of a truck engine showing the cooling fan and surrounding components",
+            "width": 1200,
+            "height": 800
+          },
+          "moreEyebrow": "Cummins engines",
+          "moreHeading": "Cummins brochures and spec sheets.",
+          "tiles": [
+            {
+              "title": "Cummins ISB6.7 Brochure",
+              "meta": "Cummins",
+              "file": "/brochures/cummins-isb6-7-brochure.pdf",
+              "size": ""
+            },
+            {
+              "title": "Cummins ISL Spec Sheet",
+              "meta": "Cummins",
+              "file": "/brochures/cummins-isl-spec-sheet.pdf",
+              "size": ""
+            },
+            {
+              "title": "ISX15 Spec Sheet",
+              "meta": "Cummins",
+              "file": "/brochures/isx15-spec-sheet.pdf",
+              "size": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bl-placed",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "brochure-library",
+        "values": {
+          "eyebrow": "International® brochures and spec sheets",
+          "heading": "Brochures by series.",
+          "series": [
+            {
+              "name": "International® MV™ Series",
+              "anchor": "series-mv",
+              "inventoryUrl": "/store/inventory",
+              "unit": "documents",
+              "image": {
+                "src": "/images/brochures/mv-series.jpg",
+                "alt": "Red International box truck on a cobblestone street in front of brick buildings",
+                "width": 1200,
+                "height": 800
+              },
+              "docs": [
+                {
+                  "title": "MV™ Series Brochure",
+                  "meta": "International® MV™ Series",
+                  "file": "/brochures/mv-series-brochure.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "MV™ Series Spec Card",
+                  "meta": "International® MV™ Series",
+                  "file": "/brochures/mv-series-spec-card.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "MV™ Series Snowplow Spec Sheet",
+                  "meta": "International® MV™ Series",
+                  "file": "/brochures/mv-series-snowplow-spec-sheet.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "MV™ Series Van Spec Sheet",
+                  "meta": "International® MV™ Series",
+                  "file": "/brochures/mv-series-van-spec-sheet.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "MV™ Series Boom Spec Sheet",
+                  "meta": "International® MV™ Series",
+                  "file": "/brochures/mv-series-boom-spec-sheet.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "MV™ Series Utility Spec Sheet",
+                  "meta": "International® MV™ Series",
+                  "file": "/brochures/mv-series-utility-spec-sheet.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "MV™ Series Recovery Spec Sheet",
+                  "meta": "International® MV™ Series",
+                  "file": "/brochures/mv-series-recovery-spec-sheet.pdf",
+                  "size": ""
+                }
+              ]
+            },
+            {
+              "name": "International® eMV™ Series",
+              "anchor": "series-emv",
+              "inventoryUrl": "/store/inventory",
+              "unit": "documents",
+              "image": {
+                "src": "/images/brochures/emv-series.jpg",
+                "alt": "Red International box truck on a cobblestone street in front of brick buildings",
+                "width": 1200,
+                "height": 800
+              },
+              "docs": [
+                {
+                  "title": "eMV™ Series Brochure",
+                  "meta": "International® eMV™ Series",
+                  "file": "/brochures/emv-series-brochure.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "eMV™ Series Spec Sheet",
+                  "meta": "International® eMV™ Series",
+                  "file": "/brochures/emv-series-spec-sheet.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "eMV™ Series Body Integration Spec Sheet",
+                  "meta": "International® eMV™ Series",
+                  "file": "/brochures/emv-series-body-integration-spec-sheet.pdf",
+                  "size": ""
+                }
+              ]
+            },
+            {
+              "name": "International® HV™ Series",
+              "anchor": "series-hv",
+              "inventoryUrl": "/store/inventory",
+              "unit": "documents",
+              "image": {
+                "src": "/images/brochures/hv-series.jpg",
+                "alt": "Red International HV dump truck on a gravel road in a quarry",
+                "width": 1200,
+                "height": 800
+              },
+              "docs": [
+                {
+                  "title": "HV™ Series 509 Spec Sheet",
+                  "meta": "International® HV™ Series",
+                  "file": "/brochures/hv-series-509-spec-sheet.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "HV™ Series 515 Spec Sheet",
+                  "meta": "International® HV™ Series",
+                  "file": "/brochures/hv-series-515-spec-sheet.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "HV™ Series 609 Spec Sheet",
+                  "meta": "International® HV™ Series",
+                  "file": "/brochures/hv-series-609-spec-sheet.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "HV™ Series 615 Spec Sheet",
+                  "meta": "International® HV™ Series",
+                  "file": "/brochures/hv-series-615-spec-sheet.pdf",
+                  "size": ""
+                }
+              ]
+            },
+            {
+              "name": "International® LT® Series",
+              "anchor": "series-lt",
+              "inventoryUrl": "/store/inventory",
+              "unit": "documents",
+              "image": {
+                "src": "/images/brochures/lt-series.jpg",
+                "alt": "White International sleeper tractor-trailer on a desert highway below rock bluffs",
+                "width": 1200,
+                "height": 800
+              },
+              "docs": [
+                {
+                  "title": "LT® Series Brochure",
+                  "meta": "International® LT® Series",
+                  "file": "/brochures/lt-series-brochure.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "LT® Series Day Cab Spec Sheet",
+                  "meta": "International® LT® Series",
+                  "file": "/brochures/lt-series-day-cab-spec-sheet.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "LT® Series Sleeper Spec Sheet",
+                  "meta": "International® LT® Series",
+                  "file": "/brochures/lt-series-sleeper-spec-sheet.pdf",
+                  "size": ""
+                }
+              ]
+            },
+            {
+              "name": "International® RH™ Series",
+              "anchor": "series-rh",
+              "inventoryUrl": "/store/inventory",
+              "unit": "documents",
+              "image": {
+                "src": "/images/brochures/rh-series.jpg",
+                "alt": "Red International tractor pulling an S13 Integrated trailer through a tree-lined town street",
+                "width": 1200,
+                "height": 800
+              },
+              "docs": [
+                {
+                  "title": "RH™ Series Brochure",
+                  "meta": "International® RH™ Series",
+                  "file": "/brochures/rh-series-brochure.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "RH™ Series Day Cab Spec Card",
+                  "meta": "International® RH™ Series",
+                  "file": "/brochures/rh-series-day-cab-spec-card.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "RH™ Series Sleeper Spec Card",
+                  "meta": "International® RH™ Series",
+                  "file": "/brochures/rh-series-sleeper-spec-card.pdf",
+                  "size": ""
+                }
+              ]
+            },
+            {
+              "name": "International® HX® Series",
+              "anchor": "series-hx",
+              "inventoryUrl": "/store/inventory",
+              "unit": "documents",
+              "image": {
+                "src": "/images/brochures/hx-series.jpg",
+                "alt": "White International mixer truck and yellow International dump truck at a quarry",
+                "width": 1200,
+                "height": 800
+              },
+              "docs": [
+                {
+                  "title": "HX® Series Brochure",
+                  "meta": "International® HX® Series",
+                  "file": "/brochures/hx-series-brochure.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "HX® Series 520 Spec Sheet",
+                  "meta": "International® HX® Series",
+                  "file": "/brochures/hx-series-520-spec-sheet.pdf",
+                  "size": ""
+                },
+                {
+                  "title": "HX® Series 620 Spec Sheet",
+                  "meta": "International® HX® Series",
+                  "file": "/brochures/hx-series-620-spec-sheet.pdf",
+                  "size": ""
+                }
+              ]
+            },
+            {
+              "name": "International® CV™ Series",
+              "anchor": "series-cv",
+              "inventoryUrl": "/store/inventory",
+              "unit": "document",
+              "image": {
+                "src": "/images/brochures/cv-series.jpg",
+                "alt": "Three white International CV work trucks on a job site near power transmission towers",
+                "width": 1200,
+                "height": 800
+              },
+              "docs": [
+                {
+                  "title": "CV™ Series Brochure",
+                  "meta": "International® CV™ Series",
+                  "file": "/brochures/cv-series-brochure.pdf",
+                  "size": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ns-placed",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "next-steps",
+        "values": {
+          "eyebrow": "Next steps",
+          "heading": "Find your truck and talk specs.",
+          "cards": [
+            {
+              "kicker": "Inventory",
+              "title": "Browse trucks",
+              "text": "See the trucks available now at Winslow-Gerolamy Motors, then talk to us about the specification you need.",
+              "linkLabel": "Browse trucks",
+              "linkUrl": "/store/inventory"
+            },
+            {
+              "kicker": "Questions",
+              "title": "Talk to our team",
+              "text": "Ask about a spec sheet or a model. Contact our dealership at 1018 Lansdowne St. West, Peterborough, Ontario.",
+              "linkLabel": "Contact us",
+              "linkUrl": "/contact"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fq",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 0,
+        "background": "card",
+        "anchor": "faq"
+      },
+      "children": [
+        {
+          "id": "fq-h",
+          "type": "heading",
+          "props": {
+            "text": "Common questions.",
+            "headingLevel": 2,
+            "eyebrow": "Brochure & spec sheet FAQs"
+          }
+        },
+        {
+          "id": "fq-list",
+          "type": "widget",
+          "props": {
+            "widget": "faq",
+            "config": {
+              "items": [
+                {
+                  "q": "Which International series have brochures and spec sheets on this page?",
+                  "a": "You can find documents for the International® MV™, eMV™, HV™, LT®, RH™, HX® and CV™ Series."
+                },
+                {
+                  "q": "Which MV Series documents are available?",
+                  "a": "The MV™ Series has a brochure, a spec card, and Snowplow, Van, Boom, Utility and Recovery spec sheets."
+                },
+                {
+                  "q": "Is there a spec sheet for eMV body integration?",
+                  "a": "Yes. The eMV™ Series documents include a Body Integration Spec Sheet, along with the series brochure and spec sheet."
+                },
+                {
+                  "q": "Which engine and powertrain documents can I download?",
+                  "a": "S13 Integrated: S13 Integrated Brochure, S13 Integrated LT and RH Series Spec Card, S13 Integrated HX Series Spec Card. Cummins: Cummins ISB6.7 Brochure, Cummins ISL Spec Sheet, ISX15 Spec Sheet."
+                },
+                {
+                  "q": "How do I download a brochure or spec sheet?",
+                  "a": "Select Download PDF beside the document, or View PDF to open it in a new browser tab."
+                },
+                {
+                  "q": "Who can help me choose a specification?",
+                  "a": "Call Winslow-Gerolamy Motors at (705) 742-3411, email info@wgmotors.ca, or visit 1018 Lansdowne St. West, Peterborough, Ontario."
+                }
+              ]
+            },
+            "snapshot": {
+              "items": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cb-placed",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "contact-band",
+        "values": {
+          "eyebrow": "Need help choosing?",
+          "heading": "Talk to our truck team.",
+          "text": "Call us or visit our dealership at 1018 Lansdowne St. West, Peterborough, Ontario.",
+          "callLabel": "",
+          "callUrl": "",
+          "emailLabel": "",
+          "emailUrl": "",
+          "ctaLabel": "Contact us",
+          "ctaUrl": "/contact"
+        }
+      }
+    }
+  ]
+}

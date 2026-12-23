@@ -1,0 +1,57 @@
+{
+  "id": "pdf-list",
+  "label": "PDF documents (view + download)",
+  "props": [
+    {
+      "key": "docs",
+      "type": "list",
+      "label": "Documents",
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "label": "Document name"
+        },
+        {
+          "key": "meta",
+          "type": "text",
+          "label": "Small line under the name"
+        },
+        {
+          "key": "file",
+          "type": "url",
+          "label": "PDF file"
+        },
+        {
+          "key": "size",
+          "type": "text",
+          "label": "File size (e.g. 2.4 MB)"
+        }
+      ]
+    },
+    {
+      "key": "tone",
+      "type": "select",
+      "label": "Style",
+      "default": "light",
+      "options": [
+        {
+          "value": "light",
+          "label": "Light rows"
+        },
+        {
+          "value": "dark",
+          "label": "Dark rows"
+        }
+      ]
+    },
+    {
+      "key": "tiles",
+      "type": "boolean",
+      "label": "Show as compact tiles",
+      "default": false
+    }
+  ],
+  "html": "{{#if tiles}}<ul class=\"pdl pdl--tiles\">{{#each docs}}<li><a class=\"pdl__tile\" href=\"{{link file}}\" download aria-label=\"{{title}} PDF, download{{#if size}}, {{size}}{{/if}}\"><span class=\"pdl__title\">{{title}}</span> <span class=\"pdl__tag\" aria-hidden=\"true\">PDF</span></a></li>{{/each}}</ul>{{else}}<ul class=\"pdl pdl--{{tone}}\">{{#each docs}}<li class=\"pdl__row\"><span class=\"pdl__icon\" aria-hidden=\"true\"></span><span class=\"pdl__name\"><span class=\"pdl__title\">{{title}}</span><span class=\"pdl__meta\">{{meta}}</span></span><span class=\"pdl__actions\"><a class=\"pdl__btn\" href=\"{{link file}}\" target=\"_blank\" rel=\"noopener\" aria-label=\"View PDF: {{title}} (opens in a new tab{{#if size}}, {{size}}{{/if}})\">View PDF</a><a class=\"pdl__btn\" href=\"{{link file}}\" download aria-label=\"Download PDF: {{title}}{{#if size}}, {{size}}{{/if}}\">Download PDF</a></span></li>{{/each}}</ul>{{/if}}",
+  "css": "&.bz-block{padding:0;margin:0}.pdl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}.pdl li{margin:0}.pdl__row{display:flex;align-items:center;gap:16px;padding:16px 16px 16px 18px;background:#fff;min-height:80px;box-sizing:border-box}.pdl__icon{flex:0 0 24px;height:30px;position:relative;background:#fff;border:1px solid #cfcfcd;border-radius:3px;box-sizing:border-box}.pdl__icon::before{content:\"\";position:absolute;top:-1px;right:-1px;border-style:solid;border-width:0 8px 8px 0;border-color:transparent #cfcfcd transparent transparent}.pdl__icon::after{content:\"PDF\";position:absolute;left:-3px;right:-1px;bottom:4px;background:#d9480f;color:#fff;font:700 8px/12px var(--font-body);text-align:center;border-radius:1px}.pdl__name{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:5px}.pdl__title{font:700 12.5px/1.35 var(--font-heading);text-transform:uppercase;letter-spacing:.01em;color:var(--ink);overflow-wrap:break-word}.pdl__meta{font:400 11px/1.4 var(--font-body);color:#595958}.pdl__actions{flex:0 0 auto;display:flex;gap:8px}.pdl__btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 12px;box-sizing:border-box;border:1px solid #8a8a88;border-radius:3px;background:#fff;color:var(--ink);font:700 9.5px/1.2 var(--font-body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap}.pdl__btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}.pdl a:focus-visible{outline:3px solid #1d5fd0;outline-offset:2px}.pdl--dark{gap:8px}.pdl--dark .pdl__row{background:rgba(255,255,255,.06)}.pdl--dark .pdl__title{color:#fff}.pdl--dark .pdl__meta{color:rgba(255,255,255,.75)}.pdl--dark .pdl__btn{border-color:#fff}.pdl--dark .pdl__btn:hover{background:#ddd;border-color:#ddd;color:var(--ink)}.pdl--dark a:focus-visible,.pdl--tiles a:focus-visible{outline-color:#fff}.pdl--tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.pdl--tiles li{display:flex}.pdl__tile{flex:1;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:14px 20px;box-sizing:border-box;border:1px solid rgba(255,255,255,.18);text-decoration:none}.pdl__tile .pdl__title{color:#fff;font-size:11.5px}.pdl__tag{flex:0 0 auto;font:700 9.5px/1 var(--font-body);letter-spacing:.14em;color:rgba(255,255,255,.75)}.pdl__tag::after{content:\" ↓\"}.pdl__tile:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.55)}@media (max-width:640px){.pdl__row{flex-wrap:wrap;gap:12px;padding:16px}.pdl__name{flex:1 1 calc(100% - 40px)}.pdl__actions{flex:1 1 100%}.pdl__btn{flex:1;min-height:44px}.pdl--tiles{grid-template-columns:1fr}}"
+}
