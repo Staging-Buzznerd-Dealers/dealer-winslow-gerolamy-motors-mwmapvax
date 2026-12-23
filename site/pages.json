@@ -207,7 +207,7 @@
     "path": "/brochures-spec-sheets",
     "out": "brochures-spec-sheets/index.html",
     "dir": "brochures-spec-sheets",
-    "status": "published",
+    "status": "draft",
     "seo": {
       "ogImage": "/images/brochures/hx-series.jpg",
       "noindex": false

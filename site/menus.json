@@ -246,8 +246,8 @@
         {
           "id": "hm-brochures",
           "label": "Brochures & Spec Sheets",
-          "type": "page",
-          "ref": "brochures-spec-sheets"
+          "type": "url",
+          "url": "/#contact"
         }
       ]
     },
@@ -396,8 +396,8 @@
         {
           "id": "hv-brochures",
           "label": "Brochures & Spec Sheets",
-          "type": "page",
-          "ref": "brochures-spec-sheets"
+          "type": "url",
+          "url": "/#contact"
         }
       ]
     },
